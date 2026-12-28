@@ -1,0 +1,92 @@
+{
+  "config": {
+    "step": {
+      "bluetooth_confirm": {
+        "title": "Set up VC-BLELIGHT",
+        "description": "Do you want to set up {name}?",
+        "data": {
+          "name": "Device name"
+        }
+      },
+      "user": {
+        "title": "Select VC-BLELIGHT device",
+        "description": "Choose a discovered device or select manual MAC address entry.",
+        "data": {
+          "address": "Device",
+          "name": "Device name (optional)"
+        }
+      },
+      "manual": {
+        "title": "Add VC-BLELIGHT manually",
+        "description": "Enter the Bluetooth MAC address of your VC-BLELIGHT device.",
+        "data": {
+          "address": "Bluetooth MAC address",
+          "name": "Device name (optional)",
+          "device_profile": "Device profile",
+          "brightness_max": "Brightness scale (100 = app default, 255 = legacy)"
+        }
+      }
+    },
+    "error": {
+      "invalid_mac": "Invalid Bluetooth MAC address format (expected AA:BB:CC:DD:EE:FF)."
+    },
+    "abort": {
+      "already_configured": "Device is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "VC-BLELIGHT options",
+        "data": {
+          "device_profile": "Device profile",
+          "brightness_max": "Brightness scale (100 = app default, 255 = legacy)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "number": {
+      "effect_speed": {
+        "name": "Effect speed"
+      },
+      "music_sensitivity": {
+        "name": "Music sensitivity"
+      },
+      "ic_count": {
+        "name": "IC pixel count"
+      },
+      "white_level": {
+        "name": "White channel"
+      },
+      "cct_level": {
+        "name": "Color temperature level"
+      },
+      "motor_speed": {
+        "name": "Motor speed"
+      },
+      "laser_speed": {
+        "name": "Laser speed"
+      }
+    },
+    "select": {
+      "music_mode": {
+        "name": "Music mode"
+      },
+      "effect_color_preset": {
+        "name": "Effect color preset"
+      },
+      "wire_order": {
+        "name": "Wire order"
+      }
+    },
+    "switch": {
+      "motor_switch": {
+        "name": "Motor"
+      },
+      "laser_switch": {
+        "name": "Laser"
+      }
+    }
+  }
+}

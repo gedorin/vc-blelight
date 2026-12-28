@@ -1,0 +1,23 @@
+{
+  "domain": "vc_blelight",
+  "name": "VC-BLELIGHT",
+  "bluetooth": [
+    {
+      "local_name": "VC-BLELIGHT*"
+    },
+    {
+      "service_uuid": "0000af30-0000-1000-8000-00805f9b34fb",
+      "manufacturer_id": 22872
+    }
+  ],
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth_adapters"
+  ],
+  "iot_class": "local_push",
+  "requirements": [
+    "bleak-retry-connector>=3.5.0"
+  ],
+  "version": "1.0.0"
+}
