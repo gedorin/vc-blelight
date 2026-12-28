@@ -18,12 +18,18 @@ VC-BLELIGHT is a custom Home Assistant integration intended as a **Raingel APP r
 
 ## Installation
 
-### HACS (recommended)
+### Home Assistant Marketplace (recommended)
 
-1. In Home Assistant, open **HACS → ⋮ (top right) → Custom repositories**.
-2. Add `https://github.com/gedorin/vc-blelight` with category **Integration**.
-3. Search for **VC-BLELIGHT**, download it, and restart Home Assistant.
-4. Go to **Settings → Devices & services → Add integration** (or confirm the discovered **VC-BLELIGHT** card) and follow the prompts.
+1. In Home Assistant, go to **Settings → Marketplace**.
+2. Click **Install from link** in the top right.
+3. Paste the repository URL:
+
+   ```text
+   https://github.com/gedorin/vc-blelight
+   ```
+
+4. Click on the new **VC-BLELIGHT** integration and click **Install**.
+5. Restart Home Assistant, then go to **Settings → Devices & services** to confirm the discovered **VC-BLELIGHT** device (or click **Add integration** and search for **VC-BLELIGHT**).
 
 ### Manual
 
