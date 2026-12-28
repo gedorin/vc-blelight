@@ -18,7 +18,16 @@ VC-BLELIGHT is a custom Home Assistant integration intended as a **Raingel APP r
 
 ## Installation
 
-1. Copy the `vc_blelight` folder into your Home Assistant configuration directory under `custom_components`, so the path is:
+### HACS (recommended)
+
+1. In Home Assistant, open **HACS → ⋮ (top right) → Custom repositories**.
+2. Add `https://github.com/gedorin/vc-blelight` with category **Integration**.
+3. Search for **VC-BLELIGHT**, download it, and restart Home Assistant.
+4. Go to **Settings → Devices & services → Add integration** (or confirm the discovered **VC-BLELIGHT** card) and follow the prompts.
+
+### Manual
+
+1. Copy the repository contents into your Home Assistant configuration directory under `custom_components/vc_blelight/`, so the path is:
 
    ```text
    <Home Assistant config>/custom_components/vc_blelight/
@@ -28,7 +37,7 @@ VC-BLELIGHT is a custom Home Assistant integration intended as a **Raingel APP r
 3. In Home Assistant, go to **Settings → Devices & services → Add integration**.
 4. Search for **VC-BLELIGHT** and follow the prompts. A nearby device may be discovered automatically; otherwise, use the manual setup and enter its Bluetooth MAC address.
 
-Home Assistant must have a Bluetooth adapter or another supported Bluetooth connection that can reach the device. Keep the device in range during setup and use.
+Home Assistant must have a Bluetooth adapter or another supported Bluetooth connection (such as an ESPHome Bluetooth proxy) that can reach the device. Keep the device in range during setup and use.
 
 ## Using the integration
 
