@@ -1,6 +1,20 @@
 # VC-BLELIGHT Home Assistant Integration
 
-VC-BLELIGHT is a custom Home Assistant integration intended as a **Raingel APP replacement** for compatible VC-BLELIGHT devices. It communicates with the device over Bluetooth and requires a working Home Assistant installation with Bluetooth connectivity to the device.
+VC-BLELIGHT is a custom Home Assistant integration intended as a **Raingel APP replacement** for compatible VC-BLELIGHT devices. It communicates locally over Bluetooth and requires a working Home Assistant installation with Bluetooth connectivity to the device.
+
+## Features
+
+- **Power, RGB Color & Brightness:** On/off control, native Home Assistant RGB color wheel, and brightness scaling (`0–100%` app default or `0–255` legacy option).
+- **All Built-in Effects:**
+  - **Magic IC:** All 18 effects with sub-mode variants (Forward/Reverse, Section, Multicolor, Alternate, Curtain Up/Down).
+  - **RGB:** Shade, Jump, Breathing, Flash.
+  - **2-Path:** All 17 2-path preset scenes.
+  - **Sphere Projector:** Shade, Jump, Breathing, Flash.
+- **Effect Speed & Color Presets:** Adjustable **Effect speed** slider (`1–100%`) and selectable **Effect color presets** (19 Magic / 30 RGB / 8 Sphere palettes).
+- **Music / Mic Modes:** Built-in device microphone reactive modes (`Classic`, `Soft`/`Roll`, `Dynamic`/`Energy`, `Disco`/`Spectrum`) plus **Music sensitivity** (`0–100%`).
+- **LED Strip Configuration:** **IC pixel count** (`16–2048`) for addressable strips and **Wire order** (`RGB`, `RBG`, `GRB`, `GBR`, `BRG`, `BGR`).
+- **White / CCT & Sphere Controls (hardware-dependent):** Dedicated **White channel** and **Color temperature level** controls for capable groups, plus **Motor** and **Laser** switches and speed sliders for Sphere projectors.
+- **Flexible Setup & Bluetooth Friendly:** Automatic Bluetooth discovery (`VC-BLELIGHT*` / `0xAF30`), manual MAC address entry, device profile override (`auto`, `rgb`, `magic`, `two_path`, `sphere`) in integration options, and automatic 60-second idle disconnect so it does not hog adapter connection slots or permanently lock out the phone app.
 
 ## Installation
 
